@@ -1,0 +1,4 @@
+FIRMWARE/Proj_Files/build/
+.DS_Store
+.vscode/
+FIRMWARE/Proj_Files/sdkconfig
